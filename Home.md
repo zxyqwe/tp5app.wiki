@@ -1,1 +1,1 @@
-Welcome to the tp5app wiki!
+[首页](首页)
